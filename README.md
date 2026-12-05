@@ -32,13 +32,13 @@ This project detects, tracks, and monitors vehicles from a traffic video using Y
 
 ## Setup and Execution
 
-### Install Dependencies
+### 1. Install Dependencies
 
 ```bash
 pip install ultralytics opencv-python "psycopg[binary]" streamlit pandas
 ```
 
-### Database Setup
+### 2. Database Setup
 
 1. Install PostgreSQL.
 2. Create a database named `vehicle_analytics`.
@@ -56,7 +56,7 @@ CREATE TABLE public.vehicle_data (
 
 4. Update the PostgreSQL username and password in `db_connection.py` and `dashboard.py` according to your local configuration.
 
-### Run the Project
+### 3. Run the Project
 
 Run the vehicle detection and tracking system:
 
@@ -64,7 +64,7 @@ Run the vehicle detection and tracking system:
 python vs_main.py
 ```
 
-Run the Streamlit dashboard:
+Run the Streamlit dashboard in a separate terminal:
 
 ```bash
 python -m streamlit run dashboard.py
