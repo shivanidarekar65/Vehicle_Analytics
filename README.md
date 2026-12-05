@@ -32,3 +32,39 @@ Install dependencies:
 
 ```bash
 pip install ultralytics opencv-python "psycopg[binary]" streamlit pandas
+
+
+## Database Setup
+
+1. Install PostgreSQL.
+2. Create a database named `vehicle_analytics`.
+3. Create the `vehicle_data` table.
+4. Update the PostgreSQL username and password in `db_connection.py` and `dashboard.py` according to your local configuration.
+
+## Run the Project
+
+Run the vehicle detection and tracking system:
+
+```bash
+python vs_main.py
+```
+
+Run the Streamlit dashboard:
+
+```bash
+python -m streamlit run dashboard.py
+```
+
+## Hardware and Implementation Note
+
+This project was implemented using OpenCV and YOLOv8 for vehicle detection and tracking.
+
+NVIDIA DeepStream and MediaMTX were not integrated due to hardware limitations. The project uses an OpenCV-based alternative implementation.
+
+## Input Video
+
+The traffic video used for testing is available locally and is not included in this repository because of its large file size.
+
+## Author
+
+Shivani Darekar
