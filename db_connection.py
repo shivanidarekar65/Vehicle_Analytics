@@ -6,7 +6,7 @@ def get_connection():
         host="localhost",
         dbname="vehicle_analytics",
         user="postgres",
-        password="YOUR_PASSWORD",
+        password="root",
         port="5432"
     )
 
