@@ -80,6 +80,14 @@ NVIDIA DeepStream and MediaMTX were not integrated due to hardware limitations. 
 
 The traffic video used for testing is available locally and is not included in this repository because of its large file size.
 
+
+## Project Demo Video
+
+**Introduction + Application Walkthrough:**
+
+[Watch Project Demo Video](https://drive.google.com/file/d/1pdzKbx2iy0-TLOXKlgGJ6wir4Bt5r3zn/view?usp=sharing)
+
+
 ## Author
 
 Shivani Darekar
